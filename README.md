@@ -7,7 +7,7 @@
 
 Third-year Software Engineering student at ISIMM, focused on agentic AI, RAG, backend engineering, and application security.
 
-<a href="https://github.com/achraaflaamari">
+<a href="https://github.com/achraaflaamari?tab=repositories">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/contact-dark.svg">
     <img src="assets/contact-light.svg" width="156" alt="View my GitHub profile">
